@@ -1,0 +1,896 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+body{
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #FFF9FB;
+}
+.header{
+    width: 100%;
+    height: 50px;
+    background-color:rgba(219, 156, 174, 0.31);
+    border-bottom: 1px solid #F0CBD5;
+    position: fixed;
+    top: 0;
+    z-index: 2000;
+}
+.header-info{
+    float: left;
+    margin:0px 30px;
+    position: relative;
+}
+.header-i1{
+    font-size: 23px;
+    color:#2B181E;
+    margin-top: 15px;
+}
+.header-info input{
+width: 240px;
+border-radius:20px;
+height: 28px;
+border: 1px solid #E9BAC7;
+background-color: #FFF9FB;
+margin-left: 25px;
+position: absolute;
+top: 13;
+color: #2B181E;
+padding: 8px 36px 8px 30px;
+}
+.header-i2{
+    color: #4A333A;
+    position: absolute;
+    left: 65;
+    top: 20;
+    z-index: 2;
+}
+.header-links{
+    float: right;
+    margin-right: 25px;
+    position: relative;
+     overflow: auto;
+}
+.header-links li{
+    display: inline-block;
+    margin:13px 13px;
+}
+.header-links li a{
+    font-size:15px;
+    color: #2B181E;
+    position: relative;
+    padding-bottom: 7px;
+    font-weight: 600;
+}
+.after-effect{
+    float: right;
+}
+.header-links li a::after{
+    content: "";
+    width: 0;
+    height:2px;
+    bottom:0;
+    left:0;
+    background-color:#C95474;
+    position: absolute;  
+    opacity: 0; 
+}
+.header-links li a:hover::after{
+    width: 100%;
+    opacity: 1;
+    transition:0.5s;
+}
+.blog-li:hover .blog-list{
+    visibility: visible;
+}
+.blog-list{
+    margin-top: 9px;
+    position: fixed;
+    background-color:#fae3ea;
+    border: 1px solid #F0CBD5;
+    height: 160px;
+    width: 120px;
+    border-radius: 10px;
+    visibility: hidden;
+}
+.blog-list li{
+    color: #2B181E;
+    display: block;
+    padding-top:10px ;
+    font-size: 14px;
+    font-weight: 500;
+    position: relative;
+    cursor: pointer;
+}
+.blog-list li::after{
+    position: absolute;
+    content: "";
+    height:1px;
+    width: 0;
+    bottom:0;
+    left:0;
+    top: 30;
+    background-color:#be395e; 
+    opacity: 0; 
+}
+.blog-list li:hover::after{
+    width: 100%;
+    opacity: 1;
+    transition:0.5s;
+} 
+.header-clear{
+    clear: both;
+}
+.first-sec-container{
+    width: 100%;
+    height: 100vh;
+}
+.first-sec-parent{
+   width: 100%;
+   height: 100%;
+   position: relative;
+   background-image: url(../imges/Pink\ Paradise_\ A\ Delicate\ Skincare\ Collection.jpg);
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.first-sec-overlay{
+    position:absolute;
+    width: 100%;
+    height: 100%;
+    background-color:rgba(255, 245, 248, 0.5);
+}
+.first-sec-heroimage{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    text-align: center;
+}
+.first-sec-heroimage h1{
+  color: #2B181E;
+  font-size: 60px;
+  text-transform: uppercase;
+  font-family: 'Playfair Display', serif;
+}
+.first-sec-heroimage p{
+    color: #A83E5C;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+.first-sec-heroimage .hero-btn{
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-top: 10px;
+    font-size: 18px;
+}
+.hero-btn1{
+background-color: #B84A68;
+ color: white;
+ border: 1.5px solid #B84A68;
+}
+.hero-btn1:hover{
+   background-color: #742b40;
+  border-color: #963752;
+}
+.hero-btn2{
+  margin-left: 8px;
+  background-color: rgba(255, 255, 255, 0.45);
+  color: #2B181E;
+  border: 1.5px solid #2B181E;
+}
+.hero-btn2:hover{
+   background-color: #2B181E;
+  color: #FFFFFF;
+}
+.welcome-h2 , .featured-h2 , .offer-h2 , .set-h2 , .team-h2 , .news-h2{
+     padding-top: 50px;
+    margin-top: 80px;
+    text-align: center;
+    color: #2B181E;
+    font-size: 40px;
+    font-weight: 800;
+    font-family: 'Playfair Display', serif;
+}
+.welcome-space , .featured-space , .offer-space , .set-space , .team-space , .news-space{
+    margin: auto;
+    background-color: #C95474;
+    width: 100px;
+    height: 3px;
+    margin-top: 15px;
+}
+.welcome-container{
+    width: 80%;
+    margin: auto;
+    margin-top: 80px;
+}
+.welcome-parent{
+    overflow: auto;
+}
+.welcome-card1{
+    width: 30%;
+    text-align: center;
+    float: left;
+   background-color: #f9f1f4;
+  border: 1px solid #E5B6C4;
+    border-radius: 12px;
+    position: relative;
+    z-index: 1;
+}
+.welcome-card1:hover i ,.welcome-card1:hover a {
+    color: #7E2440;
+}
+.welcome-card1:hover h3{
+    color:#8d465a;
+}
+.welcome-card2{
+    margin:0px  5%;
+}
+.welcome-container i{
+    margin-top: 20px;
+   color: #9E3352;
+   font-size: 30px;
+}
+.welcome-card1 h3{
+   color: #2B181E;
+    font-size: 20px;
+    margin-top: 20px;
+}
+.welcome-card1 p{
+    padding: 0 5px;
+    margin-top: 20px;
+   color: #5A3E47;
+}
+.welcome-card1:hover p{
+    color: #1A0C10;
+}
+.welcome-card1 a{
+    margin-top: 20px;
+    color: #9E3352;
+    display: block;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+.welcome-card1::after{
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+     background-color: rgba(184, 74, 104, 0.16);
+    opacity: 0;
+    z-index: -1;
+    border-radius: 10px;
+}
+.welcome-card1:hover::after{
+  width: 100%;
+  height: 100%;
+  transition: 0.5s;
+  opacity: 0.5;
+}
+.featured-container{
+  background-color: #FCEEF2;
+  width: 100%;
+  margin-top: 200px;
+}
+.featured-info{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+.featured-parent{
+    width: 80%;
+    margin: auto;
+    position: relative;
+    padding-bottom: 80px;
+}
+.featured-card1{
+     width: 30%;
+     float: left;
+     margin-top:5%;
+     height: 250px;
+     position: relative;
+}
+.featured-overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color:rgba(43, 24, 30, 0.6) ;
+    top:0;
+    left: 0;
+    text-align: center;
+    visibility: hidden;
+}
+.featured-overlay h3{
+    color: #F4A7BC;
+    font-size: 28px;
+    margin-top: 60px;
+}
+.featured-overlay p{
+    font-size: 18;
+    color: #ffffff;
+    margin-top: 30px;
+}
+.featured-overlay i{
+    margin-top: 30px;
+    color: #db587b;
+    background-color: #ffffff;
+    font-size: 26px;
+    margin-left: 10px;
+    border-radius: 5px;
+    width: 45px;
+    cursor: pointer;
+}
+.featured-card1:hover .featured-overlay{
+    visibility: visible;
+}
+.featured-card1 img{
+    width:100%;
+    height: 250px;
+}
+.fe-card2{
+    margin-left: 5%;
+}
+.offer-container{
+    width: 80%;
+    margin: auto;
+}
+.offer-parent{
+    margin-top: 50px;
+    width: 100%;
+}
+.offer-card1{
+    width: 26.6%;
+    float: left;
+    border: 1px solid #eaa6bb;
+    position: relative;
+    border-radius: 10px;
+    z-index: 1;
+}
+.offer-card2{
+    margin-left: 10%;
+}
+.offer-card1 i{
+    color: #B84A68;
+    font-size: 30px;
+    position: absolute;
+    top:20;
+    left:10;
+    cursor: pointer;
+}
+.offer-card1 h3{
+    margin-top: 20px;
+    color: #2B181E;
+    font-size: 25px;
+    margin-left: 50px;
+}
+.offer-card1 p{
+    margin-left: 45px;
+    color: #634B52;
+    margin-top: 10px;
+    padding-bottom: 40px;
+    word-spacing: 2px;
+    font-size:17px;
+    font-weight: 400;
+    padding-right: 30px;
+}
+.offer-card1:hover i{
+    color: #8F2B47;
+}
+.offer-card1:hover h3{
+    color:#1A0C10;
+}
+.offer-card1:hover p{
+    color: #2B181E;
+}
+.offer-card1:after{
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    opacity: 0;
+    background-color: #FCE7ED;
+    z-index: -1;
+    border-radius: 10px;
+}
+.offer-card1:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.8;
+    transition: 0.5s;
+}
+.offer-card3{
+    margin-top:4%;
+}
+.choose-container{
+    width: 80%;
+    margin: auto;
+    margin-top: 170px;
+}
+.choose-parent{
+    width: 100%;
+    overflow: auto;
+}
+.choose-info{
+    width: 70%;
+    float: left;
+}
+.choose-info h2{
+    padding-top: 50px;
+    color:#2B181E;
+    font-size: 35px;
+    font-weight: 800;
+    font-family: 'Playfair Display', serif;
+}
+.choose-space{
+    background-color:#B84A68;
+    width: 60px;
+    height: 3px;
+    margin-top: 15px;
+}
+.choose-info p{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    color: #4A333A;
+}
+.choose-info span{
+    display: inline-block;
+    margin-bottom:25px ;
+    color: #2B181E;
+}
+.choose-info i{
+    color: #B84A68;
+    font-size: 20px;
+}
+.choose-image{
+    float:left;
+    width: 30%;
+}
+.choose-image img{
+    margin-top: 3%;
+    display:block;
+    margin: auto;
+    width: 350px;
+    height: 450px;
+}
+.choose-dots{
+    height: 50px;
+    text-align: center;
+    margin: auto; 
+}
+.choose-dots i{
+    margin: 10px 5px;
+}
+.dot1{
+    color: #B84A68;
+}
+.dot2{
+    color: #DFB5C2;
+}
+.dot2:hover{
+    color: #B84A68; 
+}
+.stats-container{
+    margin-top: 250px;
+    width: 100%;
+    height: 400px;
+}
+.stats-parent{
+    width: 100%;
+    height: 100%;
+    background-image: url(../imges/Soft\ Girl\ Skincare\ Routine\ for\ Glowing\ Skin.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+}
+.stats-overlay{
+    position: absolute;
+     width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(255, 245, 248, 0.5);
+}
+.stats-cont{
+    width: 80%;
+    margin: auto;
+}
+.stats-card1{
+    width: 25%;
+    height: 100%;
+    float: left;
+    text-align: center;
+}
+.stats-card1 i{
+    color: #9E3352;
+    font-size: 40px;
+    margin-top: 50%;
+}
+.stats-card1 h3{
+    color: #2B181E;
+    margin-top: 10px;
+}
+.stats-card1 p{
+    color: #3d2a30;
+    font-weight: 600;
+}
+.set-container{
+    width: 80%;
+    margin: auto;
+}
+.set-parent{
+    width: 100%;
+    height: 100%;
+}
+.set-card1{
+    float: left;
+    width: 30%;
+    text-align: center;
+    border: 1px solid #e37799;
+    position: relative;
+    border-radius: 10px;
+    z-index: 1;
+    margin-top: 90px;
+}
+.set-card1:after{
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    border-radius: 10px;
+    background-color: #FCE7ED;
+    opacity: 0.8;
+     transition: 0.5s;
+    z-index: -1;
+}
+.set-card1:hover::after{
+    height: 100%;
+    width: 100%;
+    transition:0.5s;
+    opacity: 0.8;
+}
+.set-card1 h3{
+    font-size: 20px;
+    margin-top: 40px;
+    color: #9E3352;
+}
+.set-circle{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid #C95474;
+    margin: auto;
+    margin-top: 20px;
+    padding: 0 10px;
+}
+.set-circle h4{
+    font-size: 35px;
+    padding-top: 10px;
+    color: #2B181E;
+}
+.set-circle p{
+    font-size: 13px;
+    font-weight: 600;
+    color: #9E3352;
+}
+.set-p{
+    margin-top: 30px;
+    color: #5C454C;
+    font-weight: 600;
+}
+.set-card1:hover .set-p{
+    color: #2B181E;
+}
+.set-card1:hover h3{
+    color: #6f2036;
+}
+.set-card1 button{
+    padding: 10px 40px;
+    margin: 30px 0px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    background-color: #FFF5F8;
+    color: #B84A68;
+    border: 1.5px solid #B84A68;
+}
+.set-card2{
+    margin: 90px 5%;
+}
+.test-container{
+    width: 100%;
+    height: 400px;
+    margin-bottom: 100px;
+}
+.test-parent{
+    width: 100%;
+    height: 100%;
+    background-image: url(../imges/Explore\ best\ japanese\ skincare\ brands\ for\ glowing\ skin.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+}
+.test-overlay{
+    position: absolute;
+     width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color:rgba(43, 24, 30, 0.72)
+}
+.test-space{
+    width: 70%;
+    margin: auto;
+}
+.test-card1{
+    width: 40%;
+    position: relative;
+    float: left;
+}
+.test-card1 img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    margin-top: 20%;
+}
+.test-card1 h2{
+    position: absolute;
+    top:110;
+    left:120;
+    font-size: 30px;
+    color: #ffffff;
+}
+.test-card1 h3{
+    position: absolute;
+    top:150;
+    left:120;
+    font-size:17px;
+    color: #F4A7BC;
+}
+.test-card1 p{
+    margin-top: 10px;
+    font-weight: 600;
+    word-spacing: 2px;
+    color: #FCE7ED;
+}
+.test-card2{
+    margin-left: 15%;
+}
+.team-space{
+    width: 70px;
+}
+.team-container{
+    width: 80%;
+    margin: auto;
+}
+.team-parent{
+width: 100%;
+margin-top: 50px;
+}
+.team-card1{
+    width: 30%;
+    background-color: #FCEEF2;
+    border: 1px solid #F0CBD5;
+    border-radius: 10px;
+    position: relative;
+    float: left;
+    margin-bottom: 50px;
+
+}
+.team-pic{
+    height: 250px;
+    margin:30px  auto;
+    width: 80%;
+    position: relative;
+}
+.team-pic img{
+    width: 100%;
+    height: 100%;
+}
+.team-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(43, 24, 30, 0.7);
+    width: 100%;
+    height: 100%;
+    visibility: hidden;
+}
+.team-card1:hover .team-overlay{
+    visibility: visible;
+}
+.team-icon{
+   background-color: #FFF9FB;
+   width:15%;
+   text-align: center;
+   margin-left: auto;
+}
+.team-icon a{
+color:#B84A68;
+}
+.team-icon i{
+    line-height: 40px;
+    display: block;
+
+}
+.team-info{
+   text-align: center;
+}
+.team-info h3{
+    font-size: 21px;
+  color: #2B181E;
+  margin-bottom: 6px;
+   font-family: 'Playfair Display', serif;
+}
+.team-card1:hover h3{
+    color: #5b343f;
+}
+.team-info p{
+    font-size: 16px;
+  color: #9E3352;
+  font-weight: 600;
+  margin: 20px auto;
+}
+.team-card1:hover p{
+    color: #ca3b63;
+}
+.team-card1::after{
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    transition: 0.6s;
+    background-color: #ebb6c5;
+    opacity: 0.4;
+    border-radius: 10px;
+}
+.team-card1:hover::after{
+    height: 100%;
+    width: 100%;
+    opacity: 0.4;
+    transition: 0.5s;
+}
+.team-card2{
+    margin:0px 5%;
+}
+.news-container{
+    margin: auto;
+    width: 80%;
+}
+.news-parent{
+    width: 100%;
+    margin-top: 50px;
+}
+.news-card1{
+    width: 30%;
+    border: 1px solid #F0CBD5;
+    border-radius: 14px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    float: left;
+}
+.news-card1 img{
+    display: block;
+    margin: auto;
+    width: 75%;
+    height: 300px;
+    border-radius: 15px;
+    margin-top:25px;
+}
+.news-icon{
+    width:70%;
+    margin:auto;
+  text-align: center;
+}
+.news-icon span{
+    margin: 0 13px 0 2px;
+    font-weight: 500;
+    font-size: 15px;
+    color: #7A525D;
+    display: inline-block;
+}
+.news-icon .span888{
+    margin-right: 0;
+}
+.news-icon i{
+    color: #B84A68;   
+}
+.news-card1 .news-icon a{
+     display: inline-block;
+     width: auto;
+     text-decoration: none;
+}
+.news-h3{
+    font-size: 20px;
+    color: #2B181E;
+    margin-top: 10px;
+}
+.news-card1:hover .news-h3{
+    color: #9E3352;
+}
+.news-card1 p{
+font-size:14.5px ;
+color:#5C454C ;
+margin-top: 25px;
+padding: 0px 9px;
+}
+.news-card1:hover p{
+    color:#874a5c ;
+}
+.news-card1 a{
+    display: block;
+   margin-top: 30px;
+   margin-bottom: 20px;
+    color: #B84A68;
+    font-weight:600 ;
+}
+.news-card1::after{
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0%;
+    transition: 0.6s;
+    background-color: #ebb6c5;
+    opacity: 0.4;
+    border-radius: 10px;
+    z-index: -1;
+}
+.news-card1:hover::after{
+    height: 100%;
+    width: 100%;
+    opacity: 0.4;
+    transition: 0.5s;
+}
+.news-card2{
+    margin: 0 5%;
+}
+.last-container{
+    width: 100%;
+    height: 340px;
+    background-color:#F7DCE4;
+    margin-top: 100px;
+    text-align: center;
+}
+.last-container img{
+    width: 280px;
+    height: 200px;
+    border-radius: 15px;
+    margin: auto;
+    margin-top: 30px;
+}
+.last-icon i{
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    font-size: 30px;
+    background-color: #C96883;
+    margin-top: 10px;
+    color: #FFFFFF;
+    line-height: 55px;
+    margin-left: 3px;
+}
+.last-icon i:hover{
+    background-color: #9E3352;
+}
+.last-container p{
+    color: #6E4B56;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 10px;
+    word-spacing: 2px;
+}
